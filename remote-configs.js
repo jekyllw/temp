@@ -16,6 +16,8 @@ export const REMOTE_CONFIGS = [
   {
     label: "customized",
     options: [
+      { label: "Mini-MuiltCountry", value: "https://raw.githubusercontent.com/jekyllw/temp/refs/heads/main/mini.ini" },
+      { label: "Mini-noMuiltCountry", value: "https://raw.githubusercontent.com/jekyllw/temp/refs/heads/main/mini2.ini" },
       { label: "Maying", value: "https://cdn.jsdelivr.net/gh/SleepyHeeead/subconverter-config@master/remote-config/customized/maying.ini" },
       { label: "Ytoo", value: "https://cdn.jsdelivr.net/gh/SleepyHeeead/subconverter-config@master/remote-config/customized/ytoo.ini" },
       { label: "FlowerCloud", value: "https://cdn.jsdelivr.net/gh/SleepyHeeead/subconverter-config@master/remote-config/customized/flowercloud.ini" },
